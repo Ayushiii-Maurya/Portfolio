@@ -1,6 +1,6 @@
 # 🌐 Personal Portfolio
 
-![Portfolio Banner](screenshots/banner.png)
+<!-- ![Portfolio Banner](screenshots/banner.png) -->
 
 Welcome to my personal portfolio! This website showcases my skills, projects, achievements, and professional journey as a **Computer Science and Engineering graduate from Dr. B.R. Ambedkar National Institute of Technology (NIT) Jalandhar**.
 
