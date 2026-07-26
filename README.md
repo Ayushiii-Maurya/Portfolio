@@ -2,19 +2,20 @@
 
 ![Portfolio Banner](screenshots/banner.png)
 
-Welcome to my personal portfolio website! This portfolio showcases my skills, projects, achievements, and professional journey as a **Computer Science and Engineering graduate from NIT Jalandhar**.
+Welcome to my personal portfolio! This website showcases my skills, projects, achievements, and professional journey as a **Computer Science and Engineering graduate from Dr. B.R. Ambedkar National Institute of Technology (NIT) Jalandhar**.
 
 ## 🔗 Live Demo
 
-**Portfolio:** https://ayushiii-maurya.github.io/Portfolio/
+🌍 **Portfolio:** https://ayushiii-maurya.github.io/Portfolio/
 
 ## 📖 About
 
 This portfolio highlights:
 
 - 👩‍💻 About Me
-- 💼 Featured Projects
 - 🛠️ Technical Skills
+- 💡 Areas of Expertise
+- 💼 Featured Projects
 - 🏆 Achievements
 - 🎓 Education
 - 📄 Downloadable Resume
@@ -24,23 +25,31 @@ This portfolio highlights:
 
 ## 🚀 Tech Stack
 
+### Frontend
 - HTML5
 - CSS3
 - JavaScript
+
+### Icons
 - Font Awesome
+
+### Tools
+- Git
+- GitHub
+- Visual Studio Code
 
 ---
 
 ## ✨ Features
 
-- Responsive and modern UI
-- Smooth navigation
+- Modern and responsive UI
+- Mobile-friendly design
+- Interactive navigation
 - About Me section
-- Skills & Education
-- Featured Projects
-- Contact Form
-- Resume Download
-- Mobile-Friendly Design
+- Technical Skills & Education
+- Project showcase
+- Resume download
+- Contact section with social links
 
 ---
 
@@ -48,21 +57,23 @@ This portfolio highlights:
 
 ### 🚖 CampusCabs
 
-A full-stack cab booking platform designed for students with secure authentication, ride booking, ride history, and an intuitive user dashboard.
+A full-stack cab booking platform designed for students, featuring secure authentication, ride booking, ride history, and a user dashboard.
 
 **Tech Stack:** React, Node.js, Express.js, MongoDB, Tailwind CSS
 
-**GitHub:** https://github.com/Ayushiii-Maurya/CampusCabs
+🔗 GitHub:  
+https://github.com/Ayushiii-Maurya/CampusCabs
 
 ---
 
 ### 🔐 ShardVault
 
-A secure distributed file storage system that encrypts files, splits them into multiple shards, and stores them across peer nodes with fault-tolerant recovery using Reed–Solomon encoding.
+A secure distributed file storage system that encrypts files, splits them into multiple shards, and distributes them across peer nodes. It implements Reed–Solomon encoding for fault-tolerant recovery and provides REST APIs with an interactive dashboard for storage management.
 
 **Tech Stack:** Python, FastAPI, Next.js, Cryptography
 
-**GitHub:** https://github.com/Ayushiii-Maurya/ShardVault
+🔗 GitHub:  
+https://github.com/Ayushiii-Maurya/ShardVault
 
 ---
 
@@ -74,19 +85,25 @@ A secure distributed file storage system that encrypts files, splits them into m
 
 ---
 
-### 👩‍💻 About Section
+### 👩‍💻 About Me
 
 ![About](screenshots/about.png)
 
 ---
 
-### 💼 Projects Section
+### 💡 My Expertise
+
+![My Expertise](screenshots/my_expertise.png)
+
+---
+
+### 💼 Projects
 
 ![Projects](screenshots/projects.png)
 
 ---
 
-### 📬 Contact Section
+### 📬 Contact
 
 ![Contact](screenshots/contact.png)
 
@@ -94,7 +111,7 @@ A secure distributed file storage system that encrypts files, splits them into m
 
 ## 📂 Folder Structure
 
-```
+```text
 Portfolio/
 │── index.html
 │── style.css
@@ -105,47 +122,55 @@ Portfolio/
 │── work-1.png
 │── work-2.png
 │── Ayushi_Resume.pdf
-│── screenshots/
-│     ├── banner.png
-│     ├── home.png
-│     ├── about.png
-│     ├── projects.png
-│     └── contact.png
 │── README.md
+│
+└── screenshots/
+    ├── banner.png
+    ├── home.png
+    ├── about.png
+    ├── my_expertise.png
+    ├── projects.png
+    └── contact.png
 ```
 
 ---
 
-## 🛠️ Installation
+## 🛠️ Getting Started
 
-1. Clone the repository
+### Clone the repository
 
 ```bash
 git clone https://github.com/Ayushiii-Maurya/Portfolio.git
 ```
 
-2. Navigate to the project directory
+### Navigate to the project folder
 
 ```bash
 cd Portfolio
 ```
 
-3. Open `index.html` in your browser.
+### Open the website
+
+Simply open `index.html` in your preferred web browser.
 
 ---
 
-## 📬 Contact
+## 📬 Connect with Me
 
 **Ayushi Maurya**
 
-📧 Email: 1011ayushimaurya@gmail.com
+📧 Email: **1011ayushimaurya@gmail.com**
 
-🔗 LinkedIn: https://www.linkedin.com/in/ayushi-maurya-b86253285/
+💼 LinkedIn:  
+https://www.linkedin.com/in/ayushi-maurya-b86253285/
 
-💻 GitHub: https://github.com/Ayushiii-Maurya
+💻 GitHub:  
+https://github.com/Ayushiii-Maurya
 
 ---
 
-## ⭐ Support
+## ⭐ If you found this portfolio interesting...
 
-If you like this project, consider giving it a ⭐ on GitHub!
+Please consider giving this repository a **⭐ Star** on GitHub!
+
+Thank you for visiting! 😊
