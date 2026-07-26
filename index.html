@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/c0c01832c0.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="logo1.png" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#expertise">My Expertise</a></li>
+                    <li><a href="#portfolio">Project</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+               <i class="fas fa-bars" onclick="openmenu()"></i> 
+            </nav>
+            <div class="header-text">
+                <h1>Hi, I'm <span>Ayushi</span><br>Maurya</h1>
+            </div>
+        </div>
+    </div>
+<!---------------about------------->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="user.jpeg" alt="Portrait photograph of Ayushi Maurya">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Hi! I'm Ayushi Maurya, a Computer Science and Engineering graduate from NIT Jalandhar with a passion for software development, distributed systems, and full-stack web development. I enjoy designing and building scalable, user-centric applications that solve real-world problems. From developing CampusCabs, a full-stack ride-booking platform, to ShardVault, a secure distributed storage system, I love transforming ideas into reliable software. I'm always eager to learn new technologies, tackle challenging problems, and collaborate on projects that create meaningful impact.</p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links " onclick="opentab('experience')">Achievements</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <h3>&rarr;Technical Skills</h3>
+                        <ul>
+                            <li><span>Languages:</span> C, C++, Python, HTML, CSS, JavaScript, SQL</li>
+                            <li><span>Frameworks/Libraries:</span> React, Express, Node, MongoDB, MySQL, Bootstrap, Tailwind</li>
+                            <li><span>Developer Tools:</span> Visual Studio Code, Jupyter Notebooks, Google Colaboratory, Git/GitHub, Postman</li>
+                        </ul>
+                        <h3>&rarr;Areas of Interest</h3>
+                        <p>Software Development, Data Structures & Algorithms, Object-Oriented Programming, Computer Vision, Operating Systems, Computer Networks & Security (TCP/IP), Cryptography, Database Systems, Web Development, UI/UX Design</p>
+                    </div>
+           <!------------Achievements------>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>Myntra Hacker-Ramp</span><br><i>Pre-finalist, Top 60 Nationwise</i></li>
+                            <a href="https://unstop.com/certificate-preview/752ae1ef-c16d-43a6-89c0-e2651f02fc1d?utm_campaign=site-emails&utm_medium=d2c-automated&utm_source=wow-look-at-your-certificate-myntra-hackerramp-weforshe-2024" style="color: rgb(239, 37, 202);">Certificate Link</a>
+                        </ul>
+                    </div>
+            <!---------education------>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li>
+                            <span>Bachelor of Technology, Computer Science and Engineering</span><br>
+                            Dr. B.R. Ambedkar National Institute of Technology Jalandhar, Punjab<br>
+                            2022–2026<br>
+                            CGPA: 7.84/10
+                            </li>
+                            <li><span>CLASS 12th</span><br>CBSE-Percentage-91.4%</li>
+                            <li><span>CLASS 10th</span><br>CBSE-Percentage-92.6%</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<!----------expertise--------->
+<div id="expertise">
+    <div class="container">
+        <h1 class="sub-title">My Expertise</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Software Development</h2>
+                <p>Passionate about developing efficient and scalable software solutions using modern technologies. Focused on writing clean, maintainable code while delivering reliable and user-centric applications.</p>
+                <a href="#">Learn more</a>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-brain"></i>
+                <h2>Problem Solving & Algorithms</h2>
+                <p>Strong understanding of Data Structures and Algorithms with experience solving challenging coding problems. Committed to building optimized solutions that balance performance, scalability, and efficiency.</p>
+                <a href="#">Learn more</a>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-people-group"></i>
+                <h2>Collaboration & Leadership</h2>
+                <p>Experienced in collaborating on projects, hackathons, and student initiatives. Skilled at communicating ideas, coordinating teams, and fostering a positive environment to achieve shared goals.</p>
+                <a href="#">Learn more</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-------------portfolio---------->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Projects</h1>
+        <div class="work-list">
+            <!-- CampusCabs -->
+            <div class="work">
+                <img src="cabs.jpg" alt="CampusCabs app interface showing cab booking and student transportation dashboard">
+                <div class="layer">
+                    <h3>CampusCabs</h3>
+                    <p>A full-stack cab booking system for students, built with React, Node.js, Express, and MongoDB. It features ride booking, ride history, user dashboard, and secure login functionality, optimized for both web and mobile.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/Ayushiii-Maurya/CampusCabs" target="_blank" title="View Code">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://deployed-frontend.onrender.com/" target="_blank" title="Live Demo">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- ShardVault -->
+            <div class="work">
+                <img src="work-1.png" alt="ShardVault">
+                <div class="layer">
+                    <h3>ShardVault</h3>
+                    <p>Developed a secure distributed file storage system with encryption, sharding, and fault-tolerant recovery using Reed–Solomon encoding. Built REST APIs and a dashboard for file management and peer monitoring.</p>
+                    <a href="https://github.com/Ayushiii-Maurya/ShardVault" target="_blank" title="View Code">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- Code Sync -->
+            <div class="work">
+                 <img src="work-2.png" alt="Code Sync">
+                <div class="layer">
+                    <h3>Code Sync</h3>
+                    <p>Builting a real-time collaborative code editor that supports multiple users, live code execution, syntax highlighting, and an integrated chatroom for seamless teamwork.</p>
+                    <a href="#" target="_blank" title="Coming Soon">
+                        <i class="fa-solid fa-hourglass-half"></i>
+                    </a>
+                </div>
+            </div> 
+        </div>
+        <a href="#" class="btn">See More</a>
+    </div>
+</div>
+
+<!-----------------contact------------------>
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fas fa-paper-plane"></i>1011ayushimaurya@gmail.com</p>
+                <p><i class="fas fa-phone-square-alt"></i>8795362210</p>
+                <div class="social-icons">
+                    <a href="https://github.com/Ayushiii-Maurya"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.instagram.com/itsayushi00?igsh=bDBkNjFuMTQ0cGtt"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/ayushi-maurya-b86253285?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
+                </div>
+                <a href="Ayushi_Resume.pdf" download class="btn btn2">Download Resume</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright © Ayushi. Made with<i class="fas fa-heart"></i></p>
+    </div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
